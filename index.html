@@ -1,0 +1,30 @@
+// Vẽ chim
+ctx.fillStyle = "#FFD700";
+ctx.beginPath();
+ctx.arc(bird.x, bird.y, 18, 0, Math.PI * 2);
+ctx.fill();
+
+// Mỏ
+ctx.fillStyle = "orange";
+ctx.beginPath();
+ctx.moveTo(bird.x + 16, bird.y);
+ctx.lineTo(bird.x + 28, bird.y - 5);
+ctx.lineTo(bird.x + 28, bird.y + 5);
+ctx.fill();
+
+// Mắt
+ctx.fillStyle = "white";
+ctx.beginPath();
+ctx.arc(bird.x + 6, bird.y - 5, 5, 0, Math.PI * 2);
+ctx.fill();
+
+ctx.fillStyle = "black";
+ctx.beginPath();
+ctx.arc(bird.x + 7, bird.y - 5, 2, 0, Math.PI * 2);
+ctx.fill();
+
+// Cánh
+ctx.fillStyle = "#FFC107";
+ctx.beginPath();
+ctx.ellipse(bird.x - 5, bird.y + 3, 10, 6, -0.4, 0, Math.PI * 2);
+ctx.fill();
